@@ -1,5 +1,12 @@
 import Link from "next/link";
-const links = [["/models", "Models"], ["/compare", "Compare"], ["/rankings", "Rankings"], ["/labs", "AI labs"], ["/providers", "Providers"]];
+const links = [
+  ["/models", "Models"],
+  ["/compare", "Compare"],
+  ["/rankings", "Rankings"],
+  ["/labs", "AI labs"],
+  ["/providers", "Providers"],
+  ["/advisor", "AI Advisor"],
+];
 export default function Nav() {
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-ink/90 backdrop-blur">
